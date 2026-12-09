@@ -1,5 +1,7 @@
-# Invoice Intelligence Desktop Releases
+﻿# Invoice Intelligence Desktop Releases
 
-Official public release assets for Invoice Intelligence desktop.
+Official public release assets for Invoice Intelligence desktop. Source code is maintained separately.
 
-Source code is maintained separately and is not published in this repository. Installers are distributed only as GitHub Release assets. Internal test builds may be unsigned and can trigger Windows Unknown Publisher or SmartScreen warnings.
+Latest: [Windows desktop 1.0.20](downloads/InvoiceIntelligence-Setup-1.0.20.exe) | [Release notes](RELEASE-1.0.20.md)
+
+Installers are distributed directly from this repository. The current Windows installer is unsigned and Windows may show Unknown Publisher or SmartScreen. Install and restart the app to apply the update.
