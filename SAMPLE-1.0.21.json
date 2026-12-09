@@ -1,0 +1,39 @@
+{
+  "organization": "Techlife",
+  "source_document": {
+    "file_name": "TECHLIFE 3325.pdf",
+    "file_path": "C:\\Users\\Sample User\\Documents\\OCR\\Completed\\TECHLIFE 3325.pdf",
+    "file_url": "file:///C:/Users/Sample%20User/Documents/OCR/Completed/TECHLIFE%203325.pdf"
+  },
+  "documents": [
+    {
+      "document_id": "00000000-0000-4000-8000-000000000001",
+      "file_name": "TECHLIFE 3325.pdf",
+      "source_path": "C:\\Users\\Sample User\\Documents\\OCR\\Raw\\TECHLIFE 3325.pdf",
+      "local_path": "C:\\Users\\Sample User\\Documents\\OCR\\Completed\\TECHLIFE 3325.pdf",
+      "online_url": null,
+      "file_url": "file:///C:/Users/Sample%20User/Documents/OCR/Completed/TECHLIFE%203325.pdf",
+      "folder_path": "C:\\Users\\Sample User\\Documents\\OCR\\Completed",
+      "folder_url": "file:///C:/Users/Sample%20User/Documents/OCR/Completed/",
+      "source_document": {
+        "file_name": "TECHLIFE 3325.pdf",
+        "file_path": "C:\\Users\\Sample User\\Documents\\OCR\\Completed\\TECHLIFE 3325.pdf",
+        "file_url": "file:///C:/Users/Sample%20User/Documents/OCR/Completed/TECHLIFE%203325.pdf"
+      }
+    }
+  ],
+  "document_count": 1,
+  "row_count": 1,
+  "rows": [
+    {
+      "invoice_number": "INV-3325",
+      "supplier_name": "Example Supplier",
+      "grand_total": 1250,
+      "source_document": {
+        "file_name": "TECHLIFE 3325.pdf",
+        "file_path": "C:\\Users\\Sample User\\Documents\\OCR\\Completed\\TECHLIFE 3325.pdf",
+        "file_url": "file:///C:/Users/Sample%20User/Documents/OCR/Completed/TECHLIFE%203325.pdf"
+      }
+    }
+  ]
+}
