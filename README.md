@@ -2,6 +2,6 @@
 
 Official public release assets for Invoice Intelligence desktop. Source code is maintained separately.
 
-Latest: [Windows desktop 1.0.25](downloads/InvoiceIntelligence-Setup-1.0.25.exe) | [Release notes](RELEASE-1.0.25.md)
+Latest: [Windows desktop 1.0.29](downloads/InvoiceIntelligence-Setup-1.0.29.exe) | [Release notes](RELEASE-1.0.29.md)
 
 Installers are distributed directly from this repository. The current Windows installer is unsigned and Windows may show Unknown Publisher or SmartScreen. Install and restart the app to apply the update.
